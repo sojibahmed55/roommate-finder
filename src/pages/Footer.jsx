@@ -48,7 +48,7 @@ const Footer = () => {
 
 
       <div className="mt-12 border-t border-gray-700 pt-6 text-sm text-center text-gray-400">
-        © {new Date().getFullYear()} RoomMateFinder. Made with Sojib Ahmed.
+        © {new Date().getFullYear()} RoomMateFinder. Made with Sojib Ahmed .
       </div>
     </footer>
 

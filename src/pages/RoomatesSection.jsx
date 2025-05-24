@@ -26,8 +26,6 @@ const RoomatesSection = () => {
           />
         </div>
       </div>
-      
-
     </section>
     );
 };

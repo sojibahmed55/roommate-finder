@@ -38,7 +38,7 @@ const Roommate = () => {
   return (
     <div className="max-w-3xl mx-auto p-6 mt-10 bg-white rounded-xl shadow-lg">
       <h2 className="text-3xl font-bold mb-6 text-center text-gray-800">
-        Add a Listing
+        Add  Listing
       </h2>
       <form onSubmit={handleAddRoommate} className="space-y-4">
         <input
