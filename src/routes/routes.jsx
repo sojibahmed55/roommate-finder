@@ -75,12 +75,12 @@ const router = createBrowserRouter([
         loader: ({params}) => fetch(`https://10th-assignment-server-opal.vercel.app/roommates/${params.id}`),
         Component: RoommateUpdate,
       },
-      {
-        path: '*',
-        Component: ErrorPage,
-      }
     ],
   },
+  {
+    path: '*',
+    Component: ErrorPage,
+  }
 ]);
 
 export default router;
